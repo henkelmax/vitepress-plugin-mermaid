@@ -79,7 +79,7 @@ const renderChart = async () => {
   };
 
   if (mermaidPageTheme) mermaidConfig.theme = mermaidPageTheme;
-  if (hasDarkClass) mermaidConfig.theme = "dark";
+  if (hasDarkClass) mermaidConfig.theme = mermaidConfig.theme === "classic" ? "classic-dark" : "dark";
 
   let svgCode = await render(
     props.id,
