@@ -40,7 +40,7 @@
   },
   "homepage": "https://github.com/emersonbottero/vitepress-plugin-mermaid#readme",
   "peerDependencies": {
-    "mermaid": "^12.0.0",
+    "mermaid": "^12.0.0 || ^13.0.0",
     "vitepress": "^1.0.0 || ^2.0.0"
   },
   "optionalDependencies": {
